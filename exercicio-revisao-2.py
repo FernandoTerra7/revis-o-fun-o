@@ -1,6 +1,9 @@
-def listas(numeros):
-    return sorted(numeros)
+def lista(lista):
+    lista_ordenada = sorted(lista)
+    print("Lista ordenada: ",lista)
+    print("listas original: ",lista_ordenada)
 
-lista = [9,8,7,6,5,4,2]
-print("Lista ordenada: ",lista)
-print("listas certa: ",listas(lista))
+    return lista_ordenada
+
+lista_numeros = [1, 5, 2, 9,7 ]
+lista(lista_numeros)
